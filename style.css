@@ -1,0 +1,99 @@
+/* General */
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background: linear-gradient(120deg, #c1f0f6, #f7c4f3);
+    text-align: center;
+}
+
+/* Header */
+header {
+    background-color: #004d99;
+    color: #fff;
+    padding: 20px;
+    font-size: 2em;
+    text-shadow: 1px 1px #000;
+}
+
+/* Complaint Form */
+.complaint-form {
+    background-color: #fff;
+    margin: 20px auto;
+    padding: 20px;
+    width: 90%;
+    max-width: 500px;
+    border-radius: 15px;
+    box-shadow: 0 0 15px rgba(0,0,0,0.3);
+}
+.complaint-form input, .complaint-form textarea {
+    width: 90%;
+    padding: 12px;
+    margin: 8px 0;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+}
+.complaint-form button {
+    padding: 12px 20px;
+    background-color: #00b300;
+    color: white;
+    border: none;
+    cursor: pointer;
+    border-radius: 10px;
+    font-size: 1em;
+}
+.complaint-form button:hover {
+    background-color: #009900;
+}
+
+/* Dashboard */
+.dashboard {
+    background-color: #fff0f5;
+    padding: 20px;
+    margin: 20px auto;
+    width: 95%;
+    max-width: 1000px;
+    border-radius: 15px;
+    box-shadow: 0 0 15px rgba(0,0,0,0.3);
+}
+
+/* Stats */
+.stats {
+    display: flex;
+    justify-content: space-around;
+    margin-bottom: 20px;
+    font-weight: bold;
+    flex-wrap: wrap;
+}
+.stats div {
+    padding: 15px 20px;
+    border-radius: 10px;
+    color: white;
+    min-width: 120px;
+    margin: 5px;
+    font-size: 1.1em;
+}
+.stats .total { background-color: #0073e6; }
+.stats .resolved { background-color: #00b300; }
+.stats .pending { background-color: #ff9900; }
+.stats .fake { background-color: #e60000; }
+
+/* Table */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    text-align: center;
+}
+th, td {
+    padding: 10px;
+    border: 1px solid #004d99;
+}
+th {
+    background-color: #004d99;
+    color: white;
+    font-size: 1em;
+}
+td {
+    background-color: #cce6ff;
+    font-weight: bold;
+}

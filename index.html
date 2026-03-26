@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>BMP Complaint Dashboard</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- Header -->
+<header>
+    <h1>BMP Public Complaint Dashboard</h1>
+</header>
+
+<!-- Complaint Form -->
+<section class="complaint-form">
+    <h2>Submit Complaint</h2>
+    <form id="complaintForm">
+        <input type="text" placeholder="Your Name" required>
+        <input type="text" placeholder="Phone Number" required>
+        <textarea placeholder="Your Complaint" required></textarea>
+        <button type="submit">Submit Complaint</button>
+    </form>
+</section>
+
+<!-- Dashboard Section -->
+<section class="dashboard">
+    <h2>Complaint Dashboard</h2>
+    <div class="stats">
+        <div class="total">Total: <span id="totalCount">0</span></div>
+        <div class="resolved">Resolved: <span id="resolvedCount">0</span></div>
+        <div class="pending">Pending: <span id="pendingCount">0</span></div>
+        <div class="fake">Fake: <span id="fakeCount">0</span></div>
+    </div>
+    <table id="complaintTable">
+        <thead>
+            <tr>
+                <th>Tracking ID</th>
+                <th>Name</th>
+                <th>Phone</th>
+                <th>Complaint</th>
+                <th>Status</th>
+            </tr>
+        </thead>
+        <tbody></tbody>
+    </table>
+</section>
+
+<script src="script.js"></script>
+</body>
+</html>
